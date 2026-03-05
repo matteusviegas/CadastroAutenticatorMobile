@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { TextInput, View } from "react-native"; // <- importante importar
+import { TextInput, View } from "react-native";
 
 export default function LoginScreen() {
   const [email, setEmail] = useState("");
