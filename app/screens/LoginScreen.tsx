@@ -6,7 +6,11 @@ export default function LoginScreen() {
   const [senha, setSenha] = useState("");
 
   <View>
-    <TextInput value={email} onChangeText={setEmail} />
+    <TextInput
+      value={email}
+      onChangeText={setEmail}
+      onChangeText="digite seu email"
+    />
     <TextInput value={senha} onChangeText={setSenha} secureTextEntry={true} />
   </View>;
 }
